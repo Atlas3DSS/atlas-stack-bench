@@ -1,0 +1,78 @@
+{
+  "schema_version": "atlas-pvft-concept-blobs-audit/v1",
+  "paper_ref": "24051_Concept_Blobs_The_Geomet.pdf (ICLR 2027 submission)",
+  "model_dir": "/mnt/nvme/models/Qwen3.5-4B",
+  "confirm_table2_anonymization": {
+    "raw_object_acc": 1.0,
+    "raw_color_acc": 1.0,
+    "raw_material_acc": 1.0,
+    "anon_object_acc": 0.0462,
+    "anon_color_acc": 1.0,
+    "anon_material_acc": 1.0,
+    "chance_object": 0.125,
+    "anon_object_given_material_fixed": 0.9804,
+    "anon_object_given_color_fixed": 0.5585
+  },
+  "norm_geometry_vs_p89_unit_sphere": {
+    "single_norm_mean": 25.9622,
+    "single_norm_std": 0.5707,
+    "composite_norm_mean": 25.6089,
+    "dark_matter_baseline_cos_mean": 0.83777
+  },
+  "extend_minkowski_and_rank_sweep": [
+    {
+      "and_blob_rank_j": 0,
+      "color_bind_acc": 0.275,
+      "material_bind_acc": 0.4833,
+      "joint_both_bind_acc": 0.0,
+      "mean_recon_cos": 0.8758
+    },
+    {
+      "and_blob_rank_j": 4,
+      "color_bind_acc": 0.5167,
+      "material_bind_acc": 0.6833,
+      "joint_both_bind_acc": 0.05,
+      "mean_recon_cos": 0.99093
+    },
+    {
+      "and_blob_rank_j": 12,
+      "color_bind_acc": 0.5667,
+      "material_bind_acc": 0.7833,
+      "joint_both_bind_acc": 0.1333,
+      "mean_recon_cos": 0.99383
+    },
+    {
+      "and_blob_rank_j": 24,
+      "color_bind_acc": 0.5333,
+      "material_bind_acc": 0.7333,
+      "joint_both_bind_acc": 0.0833,
+      "mean_recon_cos": 0.99527
+    },
+    {
+      "and_blob_rank_j": 48,
+      "color_bind_acc": 0.5417,
+      "material_bind_acc": 0.725,
+      "joint_both_bind_acc": 0.1167,
+      "mean_recon_cos": 0.99654
+    },
+    {
+      "and_blob_rank_j": 72,
+      "color_bind_acc": 0.575,
+      "material_bind_acc": 0.7333,
+      "joint_both_bind_acc": 0.1333,
+      "mean_recon_cos": 0.99704
+    }
+  ],
+  "falsifier_f1_nonabelian_order": {
+    "n_pairs": 40,
+    "minkowski_unordered_set_symmetry": "EXACT_COMMUTATIVE_0_ORDER_BITS (w1*B_A + w2*B_B == w2*B_B + w1*B_A)",
+    "hidden_state_ab_vs_ba_cos_mean": 0.97951,
+    "causal_llm_order_acc": 0.45
+  },
+  "falsifier_f2_duplicate_instance_collapse": {
+    "n_samples": 40,
+    "socp_component_cos_x1_vs_x2_mean": 1.0,
+    "socp_distinct_dual_bind_acc": 0.0
+  },
+  "elapsed_s": 125.01
+}

@@ -1,0 +1,23 @@
+{
+  "all_passed": true,
+  "elapsed_ms": 0.219,
+  "schema_version": "atlas-stack-bench-smoke/v1",
+  "t1_pvs_score": 0.693147,
+  "t2_omniscience_stock_vs_vl": [
+    -50.0,
+    50.0
+  ],
+  "t3_kappa_range": [
+    0.008035,
+    548.964248
+  ],
+  "t4_tet_euler": 2,
+  "t5_mcnemar_p": 0.00195312,
+  "tracks_passed": {
+    "T1": true,
+    "T2": true,
+    "T3": true,
+    "T4": true,
+    "T5": true
+  }
+}
