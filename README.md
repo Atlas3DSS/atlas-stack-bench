@@ -30,6 +30,30 @@ All harness code, SDK task wrappers, evidence JSONs, and checksums run standalon
 | **T5: Clinical/Science Custody & Seam Audit** | Scientific/clinical long-context & custody | Unconditional paired scoring (`score_paired_unconditional`), exact two-sided McNemar, Wilson 95% CIs, uniform seam miss probability | Prospective `0444` pre-registration, `SHA256SUMS.txt`, all errors/timeouts counted as wrong |
 | **T6: Anthropology, Linguistics & FERM Custody** | Anthropology, cross-cultural linguistics & human-AI audits | Burling (1964) componential permutation null, Propp (1928) non-commutative motif grammar, Kariera/Kachin kinship alliance graphs, FERM `author != auditor` custody | Separates structural reasoning from English surface glosses; explicitly respects IRB human-subjects boundary (see [`atlas-anthro-bench`](https://github.com/Atlas3DSS/atlas-anthro-bench)) |
 
+## Engineering Specification & Reproducibility
+
+### Target System & Hardware
+
+- **Offline Harness & Unit Tests:** Linux, macOS, or Windows (`x86_64` / `arm64`), Python `>= 3.10`, `< 512 MB` RAM, zero GPU required. Dependencies are declared in [`pyproject.toml`](pyproject.toml) and [`requirements.txt`](requirements.txt) (Python standard library only for the core verifier and unit tests; optional `kaggle-benchmarks` SDK for hosted `kbench` execution).
+- **Bundled Live-Silicon Vaults (`evidence/*.json`):** Recorded on NVIDIA `Tesla V100-PCIE-32GB` (`sm_70`) and CPU Monte Carlo harnesses; all 7 JSON vaults are frozen and SHA-256 pinned in [`SHA256SUMS.txt`](SHA256SUMS.txt).
+
+### Data Provenance & Known Limitations
+
+- **Provenance:** All 7 bundled vaults in [`evidence/`](evidence/) derive from deterministic, pre-registered Atlas evaluations (Qwen3.5-4B dead-head L2 energy pruning, concept-blobs SOCP audit, NVML-metered V100 throughput, KV eviction/polytope studies, and 40k-trial CRN SPRT sweeps). Zero private datasets or external user records are redistributed.
+- **Known Limitations:** Running the offline test suite verifies deterministic scoring logic, McNemar/Wilson math, and cryptographic integrity of the 7 frozen vaults; regenerating raw LLM forward passes requires local GPU hardware and the referenced base model checkpoints.
+
+### Step-by-Step How to Install & Reproduce
+
+```bash
+git clone https://github.com/Atlas3DSS/atlas-stack-bench.git
+cd atlas-stack-bench
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .
+python3 -B -m unittest discover -s tests -p "test_*.py" -v
+sha256sum -c SHA256SUMS.txt
+```
+
 ## Bundled Verified Evidence Vaults (`7` Immutable JSONs in `evidence/`)
 
 We publish surviving mechanisms and falsified hypotheses on equal footing:

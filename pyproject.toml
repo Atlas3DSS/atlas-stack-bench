@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlas-stack-bench"
+version = "0.2.0"
+description = "Deterministic, zero-self-grading, Joule-metered 6-track evaluation harness covering the Atlas research stack."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "LicenseRef-MITNC-1.0"}
+authors = [
+    {name = "Atlas 3D Support Solutions (Atlas3DSS)"},
+]
+dependencies = []
+
+[project.optional-dependencies]
+cases = [
+    "numpy>=1.26,<3.0",
+    "torch>=2.2",
+    "transformers>=4.45",
+]
+kaggle = [
+    "kaggle-benchmarks",
+]
+
+[project.scripts]
+atlas-stack-bench = "atlas_stack_bench:main"
+
+[tool.setuptools]
+py-modules = ["atlas_stack_bench", "kaggle_benchmarks_tasks"]

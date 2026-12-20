@@ -1,0 +1,11 @@
+# Core harness (atlas_stack_bench.py, kaggle_benchmarks_tasks.py offline mode,
+# and tests/) uses the Python >=3.10 standard library only.
+#
+# Live-weight GPU case scripts (cases/case1_p89_dead_head_remake.py and
+# cases/case2_concept_blobs_audit.py) require:
+numpy>=1.26,<3.0
+torch>=2.2
+transformers>=4.45
+
+# Optional for online Kaggle Benchmarks execution (offline recorder built in):
+# kaggle-benchmarks
