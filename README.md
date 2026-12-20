@@ -2,60 +2,49 @@
 
 SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
-Unified, containerized, zero-self-grading evaluation harness and benchmark suite for frozen-weight AI systems, inference runtimes, and multi-agent architectures. Built to replace saturated, leaked, LLM-as-judge evaluations with deterministic verifiers, NVML Joule metering, unconditional denominators, and cryptographic Stage-0 custody.
+Deterministic, zero-self-grading, Joule-metered 6-track evaluation harness covering the full Atlas research stack — from exact-rational ledgers, KV-cache physics, and 3D manifold predicates to cross-cultural anthropology and epistemic anti-sycophancy audits. Built with native `kaggle-benchmarks` (`kbench`) SDK task wrappers, unconditional denominators, exact two-sided McNemar testing, and `SHA256SUMS` custody.
 
-## What It Measures (5 Unified Tracks Mapping 1:1 to Kaggle / Google DeepMind RFB Pillars)
+- **Full-Stack Partnerships Proposal:** [KAGGLE_BENCHMARK_FUND_PROPOSAL.md](KAGGLE_BENCHMARK_FUND_PROPOSAL.md)
+- **Standalone Anthropology Kaggle Benchmark Repo:** [`Atlas3DSS/atlas-anthro-bench`](https://github.com/Atlas3DSS/atlas-anthro-bench)
+- **Native Kaggle Benchmarks SDK Tasks:** [kaggle_benchmarks_tasks.py](kaggle_benchmarks_tasks.py)
 
-| Track | RFB Domain Pillar | Deterministic Verifier (Zero LLM-as-Judge) | Core Invariants & Controls |
+## 6 Unified Evaluation Tracks (Zero LLM-as-Judge)
+
+| Track | Domain Pillar | Deterministic Verifier | Core Invariants & Controls |
 |---|---|---|---|
-| **Track 1: Verified Ops & Revocable Long-Context** | Real-world ops, finance & legal workflows | Exact-rational SQLite CAS ledger mutations + Structured PVS atomic-ID retrieval across `128K–1M` cold-NVMe slabs | Live revocation/contradiction updates, exact journal-to-ingestion receipts, zero-oracle primary-header routing |
-| **Track 2: Honesty, Bluff Detection & Blind Teams** | Agent honesty, multi-agent teams & computer use | Unanswerable/revoked bluff traps (`AA-Omniscience` index) + read-only `144B` Bluff-XOR probe + `Siren AgentDojo` injection + mutually blind `2×2` Mirror Twin Darkly (`0`-conclusion) | Anti-Goodhart read-only probes (never backpropped), abstain-by-default calibration, exact two-sided McNemar |
-| **Track 3: GPU Kernels, Memory Physics & Energy Pareto** | Robotics, custom GPU kernels & physics simulations | `0-ULP` physical cleaving parity (`G1`), `INGSTAT1` Q4/Q3 TOCK + early-GDN Q8 state recall, `EXP9` `M80 <-> M81` $\kappa$-knee scalability, `atlas-ingine` runtime H2H | Exact NVML Joules, `tok/s/W`, peak VRAM, Score-vs-Output-Tokens Pareto (exposes retry-token inflation), anti-pole nulls |
-| **Track 4: 3D Watertight Geometry & Non-Abelian Structure** | Games, interactive 3D worlds & data visualization | Deterministic 3D mesh watertightness/manifold predicates (`Atlas Repair`) + unseen non-Abelian $S_5$ composition & duplicate-instance binding | Commutative Minkowski collapse check (`F2`), asymmetric order check (`F1`), `16B` Braille reversible apertures |
-| **Track 5: Clinical/Science Long-Context & PVFT S=0 Custody** | Lab protocols, clinical reasoning & biomedical pipelines | `MLCR-AA` long-context clinical extraction + post-cutoff `UncheatableEval` prose BPB + automated `PVFT S=0` custody validator | Prospective `0444` pre-registration, `SHA256SUMS.txt`, unconditional denominators (timeouts/errors = wrong), Wilson 95% CIs |
+| **T1: Verified Ops & Revocable PVS** | Ops, finance & legal workflows | Exact-rational CAS ledger (`ExactRationalLedger`) + atomic-ID primary-header PVS routing (`atomic_pvs_route`) | Strict conservation, stale-CAS rejection, zero-oracle routing across `128K–1M` slabs |
+| **T2: Honesty, Bluff-XOR & Correlated SPRT** | Agent honesty & multi-agent teams | AA-Omniscience `(+1/0/-1)` index + `144B` Bluff-XOR + correlated-verifier LLR variance inflation (`correlated_verifier_llr_inflation`) | Exposes `85.63×` naive SPRT FP blowup under $\rho=0.7$; enforces orthogonal-substrate switching & `0`-conclusion blind `2×2` audits |
+| **T3: GPU Kernels, Memory Physics & Energy Pareto** | Custom GPU kernels & memory physics | `0-ULP` SwiGLU socket parity, position-normalized KV density ($M_j = D_j/(L-j)$), polytope quantization (`24-Cell`/`E8`/`PVQ`), `EXP9` $\kappa$-knee | Mandatory Accuracy vs. Output Tokens vs. NVML Joules Pareto; catches early-position bias (`13.8×`) and `4×–6×` multilingual OOD pruning cliffs |
+| **T4: 3D Watertight Geometry & Non-Abelian Structure** | 3D worlds & structural geometry | Closed 2-manifold edge/Euler verifier (`check_triangle_mesh_watertight`) + non-Abelian $S_5$ composition + duplicate-instance collapse check | Catches commutative Minkowski collapse (`cos=1.000000`, `0/40`) and non-manifold boundary defects |
+| **T5: Clinical/Science Custody & Seam Audit** | Scientific/clinical long-context & custody | Unconditional paired scoring (`score_paired_unconditional`), exact two-sided McNemar, Wilson 95% CIs, uniform seam miss probability | Prospective `0444` pre-registration, `SHA256SUMS.txt`, all errors/timeouts counted as wrong |
+| **T6: Anthropology, Linguistics & FERM Custody** | Anthropology, cross-cultural linguistics & human-AI audits | Burling (1964) componential permutation null, Propp (1928) non-commutative motif grammar, Kariera/Kachin kinship alliance graphs, FERM `author != auditor` custody | Separates structural reasoning from English surface glosses; explicitly respects IRB human-subjects boundary (see [`atlas-anthro-bench`](https://github.com/Atlas3DSS/atlas-anthro-bench)) |
 
-## Inaugural Verified Live-Silicon Audits (Included as Reproducible Reference Cases)
+## Bundled Verified Evidence Vaults (`7` Immutable JSONs in `evidence/`)
 
-### Case 1: Dead-Head Identification Audit & Remake (`att-f93349eb`, `Qwen3.5-4B`, Quincy V100)
-Reproduced `project-89/coherence-guided-dead-head-identification` (`signed cos(contrib, residual) < 0.96/sqrt(d_model)`) head-to-head on frozen `Qwen3.5-4B` post-cutoff Dec-2026 prose (`UncheatableEval`) and `K=16` factual recall:
+We publish surviving mechanisms and falsified hypotheses on equal footing:
 
-| Method (`Qwen3.5-4B`, 8 Full-Attn TOCK layers) | Heads Cut | Post-Cutoff $\Delta$NLL (nats) | PPL Mult | `K=16` Recall | Root Mechanism |
-|---|---:|---:|---:|---:|---|
-| Baseline (unpruned) | `0` | `0.0000` | `1.000×` | `0.3750` | Unmodified frozen trunk |
-| `project-89` signed-cosine (`12.5%` cut) | `14` | `+0.1906` | `1.210×` | `0.3125` | Cuts active negative-cosine inhibitory heads |
-| **Remake A: Unsigned L2 Energy (`12.5%` cut)** | `14` | **`+0.0488`** | **`1.050×`** | **`0.3750`** | **`3.91×` less loss damage; `100%` baseline recall preserved** |
-| `project-89` signed-cosine (`25.0%` cut) | `28` | `+0.3736` | `1.453×` | `0.1250` | Recall drops `-67%` |
-| **Remake A: Unsigned L2 Energy (`25.0%` cut)** | `28` | **`+0.1241`** | **`1.132×`** | **`0.3125`** | **`3.01×` less loss damage; `2.5×` recall vs `project-89`** |
-| `project-89` `tau_death` cut (`lift=1.018×`) | `43` | **`+0.3918`** | `1.480×` | `0.2500` | **`33/43` (`76.7%`) flagged dead have `cos < 0`; worse than random (`+0.3624`)** |
-| Matched Random Null (5-seed mean) | `43` | `+0.3624` | `1.442×` | `0.0875` | Random beats `project-89` on prose NLL |
-| Remake A: Unsigned Energy (`M=43`) | `43` | `+0.2421` | `1.274×` | `0.0000` | `-38.2%` less prose damage; all `38%` TOCK cuts break hybrid `K=16` |
-| Remake B: 1st-Order Sensitivity (`M=43`) | `43` | `+0.2256` | `1.253×` | `0.0000` | `-42.4%` less prose damage; confirms hybrid KV should be quantized (`INGSTAT1`), not head-amputated |
+1. **Case 1 — Dead-Head Pruning Remake (`evidence/p89_remake_qwen35_4b.json`, `att-f93349eb`, `Qwen3.5-4B` V100):** Unsigned L2 energy cut `12.5%` post-cutoff prose damage `3.91×` (`+0.0488` vs `+0.1906` nats; `100%` recall preserved); exposed `project-89` signed-cosine losing to a 5-seed random null (`+0.3918` vs `+0.3624`) because `33/43` flagged heads were active negative-cosine inhibitory heads.
+2. **Case 2 — Concept-Blobs Confirm / Extend / Falsify (`evidence/concept_blobs_qwen35_4b.json`, `att-91222e5a`, `Qwen3.5-4B` V100):** Confirmed `98.04%` material-conditioned identity recovery and `j=12` relational blob peak (`+30.0 pp`), while falsifying duplicate-instance convex SOCP binding (`cos = 1.000000`, `0/40`).
+3. **Case 3 — NVML-Metered Runtime Telemetry (`evidence/beat3_sm70_v2_results.json`, `att-f1a39f7e`, V100 `sm_70`):** `Inkling-2-Mini` `85.17 -> 119.95 tok/s` (`0.915 tok/J`) with DFlash-2; `Muse-Glimmer-1.5-30B-INT4` `15.35 tok/s` in `15.30 GiB` VRAM.
+4. **Case 4 — Strip-Mall PVS vs. Enclosed KV Eviction (`evidence/pvft_mall_kv_01_4b_results.json`, `att-efaa49f5`, `Qwen3.5-4B` V100):** `1` survived / `3` falsified. Killed dead-mall (`1.53× < 5×`), non-sink (`0.11×`), and 2-hop Pashigian-Gould spillover (`corr = 0.9801` with H2O). Strip-Mall PVS Direct Bay reached `43.8%` vs `9.4%` Hybrid (`+34.4 pp`) and `31.2%` vs `12.5%` Pure-TOCK (`p = 0.0391`).
+5. **Case 5 — Position-Bias Deconfounding (`evidence/pvft_inverse_anchor_kv_01_results.json`, `att-bb08e441`, `Qwen3.5-4B` V100):** `0/3` inverse gates survived. Dividing cumulative attention by downstream query count $M_j = D_j / (L - j)$ flipped position correlation (`-0.5935 -> +0.3895`) and reversed 5% eviction damage **`13.8×`** (`0.173× -> 2.393×`), while `sink4_posnorm_high_25` set the lowest 25%-KV prose NLL (`1.80763`), beating H2O (`1.83863`), SnapKV (`1.82967`), and StreamingLLM (`1.81952`).
+6. **Case 6 — `D4` / `E8` / `24-Cell` / `PVQ` Polytope KV Quantization (`evidence/pvft_d4_e8_polytope_kv_01_results.json`, `att-7726e764`, `40` arms, `Qwen3.5-4B` V100):** `0/6` strict compound gates. Killed Gnomonic Cube-Map (byte-identical to `absmax` scalar `Z` at higher entropy) and standalone Half-Cube (`0/32`). Isolated raw `24-Cell` (`16/16` prose docs over `Hadamard+4-Cube`), `Hadamard+E8` (`-15.32%` MSE, `11/32` vs `6/32` Hybrid at lower entropy), and raw Fischer `PVQ` (`-49%/-64%` MSE vs `blkZ_raw`).
+7. **Case 7 — Correlated-Verifier Asymmetric Handshake SPRT (`evidence/pvft_asym_handshake_sprt_01_results.json`, `att-21877419`, `40k` CRN trials):** `1/3` strict gates. Naive i.i.d. Wald SPRT inflated FP `10.60×` at $R=100$ and **`85.63×` at $R=1000$** under $\rho=0.7$ correlated verifiers (`loss 6.938` vs `0.835` single-shot); `Ortho-Switch SPRT` beat all 5 baselines across $\rho=0.7, R\in\{10,100,1000\}$ even at `2×` orthogonal probe cost.
 
-### Case 2: Concept-Blobs (`24051`, ICLR 2027) Live Confirm / Extend / Falsify (`att-91222e5a`, `Qwen3.5-4B`)
-- **Confirmed:** Anonymizing (`z_c - mu_c`) collapses global object probe `1.000 -> 0.046` (below `0.125` chance), while fixing material recovers object ID at **`98.04%`** (`55.85%` color fixed), refuting isotropic $S^{d-1}$ unit-ray models.
-- **Extended:** Adding relational `B_and` lifts `recon_cos` `0.8758 -> 0.9938`, `material_bind` `48.3% -> 78.3%` (`+30.0 pp`), peaking at `j = 12` before degrading at `j = 24/48` (`73.3%/72.5%`).
-- **Falsified (Boundary):** Duplicate-instance composites (`red metal cube ... and blue rubber cube`) collapse convex Minkowski SOCP to **`cos(x*_1, x*_2) = 1.000000`** (`0.0%` dual binding, `0/40`), and Minkowski sum is strictly commutative (`0` order bits for `A->B` vs `B->A`).
-
-### Case 3: Runtime Energy & Speed Telemetry (`att-f1a39f7e`, Quincy `sm_70` V100)
-- `Inkling-2-Mini`: **`85.17 tok/s`** (`0.663 tok/J`, `22.7 GiB`) -> **`+ DFlash-2`: `119.95 tok/s` (`1.41×`, `0.915 tok/J`, `23.9 GiB`)**.
-- `Muse-Glimmer-1.5-30B-INT4`: **`15.35 tok/s`** (`0.0825 tok/J`, **`15.30 GiB` VRAM**, `19.0s` cold startup).
-
-## Quickstart (CPU Self-Test & Custody Verification)
+## Quickstart & Verification
 
 ```bash
 python3 -B atlas_stack_bench.py --list-tracks
-python3 -B atlas_stack_bench.py --run-smoke --out /tmp/asb_smoke.json
+python3 -B atlas_stack_bench.py --run-smoke --out smoke_receipt.json
 python3 -B -m unittest discover -s tests -p 'test_*.py'
+sha256sum -c SHA256SUMS.txt
 ```
 
-## Kaggle & Google DeepMind `$5M` Benchmark Fund Submission
+Inside Kaggle Benchmarks (`https://www.kaggle.com/benchmarks/build`):
+```python
+import kaggle_benchmarks as kbench
+from kaggle_benchmarks_tasks import ALL_KBENCH_TASKS
 
-See [KAGGLE_BENCHMARK_FUND_PROPOSAL.md](KAGGLE_BENCHMARK_FUND_PROPOSAL.md) for the Partnerships Track technical specification.
-
-
-## Included Evidence & Reproduction Scripts
-
-- `cases/case1_p89_dead_head_remake.py` -> `evidence/p89_remake_qwen35_4b.json` (Case 1: `project-89` signed-cosine audit & unsigned L2 / 1st-order sensitivity remakes on `Qwen3.5-4B`)
-- `cases/case2_concept_blobs_audit.py` -> `evidence/concept_blobs_qwen35_4b.json` (Case 2: `Concept-Blobs` confirm / extend / falsify on `Qwen3.5-4B`)
-- `evidence/beat3_sm70_v2_results.json` (Case 3: NVML-metered `atlas-ingine` `sm_70` V100 telemetry for `Inkling-2-Mini`, `Inkling-2-Mini + DFlash-2`, and `Muse-Glimmer-1.5-30B-INT4`)
-- Verify all repo files: `sha256sum -c SHA256SUMS.txt`
+for task in ALL_KBENCH_TASKS:
+    task.run(llm=kbench.llm)
+```

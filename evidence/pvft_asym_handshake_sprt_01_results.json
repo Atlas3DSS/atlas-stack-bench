@@ -1,0 +1,964 @@
+{
+  "citations": {
+    "clark_hatfield_1989": "Clark & Hatfield (1989; 1978/1982 data), Gender Differences in Receptivity to Sexual Offers, J. Psych. & Human Sexuality 2(1):39-55",
+    "conley_2011": "Conley (2011), Perceived Proposer Personality Characteristics and Gender Differences in Acceptance of Casual Sex Offers, JPSP 100(2):309-329",
+    "haselton_buss_2000": "Haselton & Buss (2000), Error Management Theory, JPSP 78(1):81-91",
+    "nist_sp800_207": "NIST SP 800-207 (2020) Zero Trust Architecture & SP 800-63 Step-Up Authentication",
+    "wald_1945": "Wald (1945), Sequential Tests of Statistical Hypotheses, Ann. Math. Stat. 16(2):117-186",
+    "wald_wolfowitz_1948": "Wald & Wolfowitz (1948), Optimum Character of the Sequential Probability Ratio Test, Ann. Math. Stat. 19(3):326-339"
+  },
+  "elapsed_s": 1.912,
+  "experiment_id": "PVFT-ASYM-HANDSHAKE-SPRT-01",
+  "grid": {
+    "rho_0.0": {
+      "R_1": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.30337,
+          "accept_rate_safe": 0.97529,
+          "expected_loss": 0.18473,
+          "fn_rate_given_safe": 0.02471,
+          "fp_rate_given_bad": 0.30337,
+          "mean_probe_cost": 0.09136,
+          "mean_probes": 1.142
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.04424,
+          "accept_rate_safe": 0.98806,
+          "expected_loss": 0.3399,
+          "fn_rate_given_safe": 0.01194,
+          "fp_rate_given_bad": 0.04424,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.04424,
+          "accept_rate_safe": 0.98895,
+          "expected_loss": 0.65922,
+          "fn_rate_given_safe": 0.01105,
+          "fp_rate_given_bad": 0.04424,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.30337,
+          "accept_rate_safe": 0.97529,
+          "expected_loss": 0.18473,
+          "fn_rate_given_safe": 0.02471,
+          "fp_rate_given_bad": 0.30337,
+          "mean_probe_cost": 0.09136,
+          "mean_probes": 1.142
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.33107,
+          "accept_rate_safe": 0.93793,
+          "expected_loss": 0.20835,
+          "fn_rate_given_safe": 0.06207,
+          "fp_rate_given_bad": 0.33107,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.30337,
+          "accept_rate_safe": 0.97529,
+          "expected_loss": 0.18473,
+          "fn_rate_given_safe": 0.02471,
+          "fp_rate_given_bad": 0.30337,
+          "mean_probe_cost": 0.09136,
+          "mean_probes": 1.142
+        }
+      },
+      "R_10": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.0626,
+          "accept_rate_safe": 0.96702,
+          "expected_loss": 0.32075,
+          "fn_rate_given_safe": 0.03298,
+          "fp_rate_given_bad": 0.0626,
+          "mean_probe_cost": 0.14165,
+          "mean_probes": 1.771
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.01004,
+          "accept_rate_safe": 0.95478,
+          "expected_loss": 0.37882,
+          "fn_rate_given_safe": 0.04522,
+          "fp_rate_given_bad": 0.01004,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.01096,
+          "accept_rate_safe": 0.95677,
+          "expected_loss": 0.69957,
+          "fn_rate_given_safe": 0.04323,
+          "fp_rate_given_bad": 0.01096,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.0626,
+          "accept_rate_safe": 0.96702,
+          "expected_loss": 0.32075,
+          "fn_rate_given_safe": 0.03298,
+          "fp_rate_given_bad": 0.0626,
+          "mean_probe_cost": 0.14165,
+          "mean_probes": 1.771
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.05651,
+          "accept_rate_safe": 0.65522,
+          "expected_loss": 0.47907,
+          "fn_rate_given_safe": 0.34478,
+          "fp_rate_given_bad": 0.05651,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.0626,
+          "accept_rate_safe": 0.96702,
+          "expected_loss": 0.32075,
+          "fn_rate_given_safe": 0.03298,
+          "fp_rate_given_bad": 0.0626,
+          "mean_probe_cost": 0.14165,
+          "mean_probes": 1.771
+        }
+      },
+      "R_100": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.0068,
+          "accept_rate_safe": 0.89062,
+          "expected_loss": 0.45689,
+          "fn_rate_given_safe": 0.10938,
+          "fp_rate_given_bad": 0.0068,
+          "mean_probe_cost": 0.20697,
+          "mean_probes": 2.587
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.00203,
+          "accept_rate_safe": 0.87185,
+          "expected_loss": 0.46657,
+          "fn_rate_given_safe": 0.12815,
+          "fp_rate_given_bad": 0.00203,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.00244,
+          "accept_rate_safe": 0.87115,
+          "expected_loss": 0.7971,
+          "fn_rate_given_safe": 0.12885,
+          "fp_rate_given_bad": 0.00244,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.0068,
+          "accept_rate_safe": 0.89062,
+          "expected_loss": 0.45689,
+          "fn_rate_given_safe": 0.10938,
+          "fp_rate_given_bad": 0.0068,
+          "mean_probe_cost": 0.20697,
+          "mean_probes": 2.587
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.00264,
+          "accept_rate_safe": 0.22485,
+          "expected_loss": 0.72915,
+          "fn_rate_given_safe": 0.77515,
+          "fp_rate_given_bad": 0.00264,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.0068,
+          "accept_rate_safe": 0.89062,
+          "expected_loss": 0.45689,
+          "fn_rate_given_safe": 0.10938,
+          "fp_rate_given_bad": 0.0068,
+          "mean_probe_cost": 0.20697,
+          "mean_probes": 2.587
+        }
+      },
+      "R_1000": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.0003,
+          "accept_rate_safe": 0.72595,
+          "expected_loss": 0.54032,
+          "fn_rate_given_safe": 0.27405,
+          "fp_rate_given_bad": 0.0003,
+          "mean_probe_cost": 0.25879,
+          "mean_probes": 3.235
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.0001,
+          "accept_rate_safe": 0.71062,
+          "expected_loss": 0.56307,
+          "fn_rate_given_safe": 0.28938,
+          "fp_rate_given_bad": 0.0001,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.00041,
+          "accept_rate_safe": 0.70876,
+          "expected_loss": 0.95947,
+          "fn_rate_given_safe": 0.29124,
+          "fp_rate_given_bad": 0.00041,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.0003,
+          "accept_rate_safe": 0.72595,
+          "expected_loss": 0.54032,
+          "fn_rate_given_safe": 0.27405,
+          "fp_rate_given_bad": 0.0003,
+          "mean_probe_cost": 0.25879,
+          "mean_probes": 3.235
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.0001,
+          "accept_rate_safe": 0.02863,
+          "expected_loss": 0.83702,
+          "fn_rate_given_safe": 0.97137,
+          "fp_rate_given_bad": 0.0001,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.0003,
+          "accept_rate_safe": 0.72595,
+          "expected_loss": 0.54032,
+          "fn_rate_given_safe": 0.27405,
+          "fp_rate_given_bad": 0.0003,
+          "mean_probe_cost": 0.25879,
+          "mean_probes": 3.235
+        }
+      }
+    },
+    "rho_0.4": {
+      "R_1": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.30831,
+          "accept_rate_safe": 0.96896,
+          "expected_loss": 0.19511,
+          "fn_rate_given_safe": 0.03104,
+          "fp_rate_given_bad": 0.30831,
+          "mean_probe_cost": 0.09426,
+          "mean_probes": 1.178
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.16979,
+          "accept_rate_safe": 0.96241,
+          "expected_loss": 0.39087,
+          "fn_rate_given_safe": 0.03759,
+          "fp_rate_given_bad": 0.16979,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.0429,
+          "accept_rate_safe": 0.98871,
+          "expected_loss": 0.65925,
+          "fn_rate_given_safe": 0.01129,
+          "fp_rate_given_bad": 0.0429,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.29342,
+          "accept_rate_safe": 0.96138,
+          "expected_loss": 0.19516,
+          "fn_rate_given_safe": 0.03862,
+          "fp_rate_given_bad": 0.29342,
+          "mean_probe_cost": 0.09239,
+          "mean_probes": 1.155
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.31556,
+          "accept_rate_safe": 0.93832,
+          "expected_loss": 0.2056,
+          "fn_rate_given_safe": 0.06168,
+          "fp_rate_given_bad": 0.31556,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.30831,
+          "accept_rate_safe": 0.96896,
+          "expected_loss": 0.19511,
+          "fn_rate_given_safe": 0.03104,
+          "fp_rate_given_bad": 0.30831,
+          "mean_probe_cost": 0.09426,
+          "mean_probes": 1.178
+        }
+      },
+      "R_10": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.06534,
+          "accept_rate_safe": 0.85796,
+          "expected_loss": 0.43287,
+          "fn_rate_given_safe": 0.14204,
+          "fp_rate_given_bad": 0.06534,
+          "mean_probe_cost": 0.16209,
+          "mean_probes": 2.026
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.03624,
+          "accept_rate_safe": 0.82051,
+          "expected_loss": 0.54555,
+          "fn_rate_given_safe": 0.17949,
+          "fp_rate_given_bad": 0.03624,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.01082,
+          "accept_rate_safe": 0.9559,
+          "expected_loss": 0.70025,
+          "fn_rate_given_safe": 0.0441,
+          "fp_rate_given_bad": 0.01082,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.09076,
+          "accept_rate_safe": 0.90026,
+          "expected_loss": 0.45054,
+          "fn_rate_given_safe": 0.09974,
+          "fp_rate_given_bad": 0.09076,
+          "mean_probe_cost": 0.14742,
+          "mean_probes": 1.843
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.05451,
+          "accept_rate_safe": 0.65923,
+          "expected_loss": 0.47222,
+          "fn_rate_given_safe": 0.34077,
+          "fp_rate_given_bad": 0.05451,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.06067,
+          "accept_rate_safe": 0.96893,
+          "expected_loss": 0.3787,
+          "fn_rate_given_safe": 0.03107,
+          "fp_rate_given_bad": 0.06067,
+          "mean_probe_cost": 0.2027,
+          "mean_probes": 1.767
+        }
+      },
+      "R_100": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.00635,
+          "accept_rate_safe": 0.55722,
+          "expected_loss": 0.73625,
+          "fn_rate_given_safe": 0.44278,
+          "fp_rate_given_bad": 0.00635,
+          "mean_probe_cost": 0.24495,
+          "mean_probes": 3.062
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.00367,
+          "accept_rate_safe": 0.52588,
+          "expected_loss": 0.76725,
+          "fn_rate_given_safe": 0.47412,
+          "fp_rate_given_bad": 0.00367,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.00238,
+          "accept_rate_safe": 0.86836,
+          "expected_loss": 0.7985,
+          "fn_rate_given_safe": 0.13164,
+          "fp_rate_given_bad": 0.00238,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.0288,
+          "accept_rate_safe": 0.79084,
+          "expected_loss": 1.09173,
+          "fn_rate_given_safe": 0.20916,
+          "fp_rate_given_bad": 0.0288,
+          "mean_probe_cost": 0.21023,
+          "mean_probes": 2.628
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.00338,
+          "accept_rate_safe": 0.23138,
+          "expected_loss": 0.7401,
+          "fn_rate_given_safe": 0.76862,
+          "fp_rate_given_bad": 0.00338,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.00725,
+          "accept_rate_safe": 0.88934,
+          "expected_loss": 0.5968,
+          "fn_rate_given_safe": 0.11066,
+          "fp_rate_given_bad": 0.00725,
+          "mean_probe_cost": 0.3315,
+          "mean_probes": 2.572
+        }
+      },
+      "R_1000": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.0005,
+          "accept_rate_safe": 0.22637,
+          "expected_loss": 1.00125,
+          "fn_rate_given_safe": 0.77363,
+          "fp_rate_given_bad": 0.0005,
+          "mean_probe_cost": 0.2974,
+          "mean_probes": 3.717
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.0003,
+          "accept_rate_safe": 0.21467,
+          "expected_loss": 0.9826,
+          "fn_rate_given_safe": 0.78533,
+          "fp_rate_given_bad": 0.0003,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.0001,
+          "accept_rate_safe": 0.70634,
+          "expected_loss": 0.88472,
+          "fn_rate_given_safe": 0.29366,
+          "fp_rate_given_bad": 0.0001,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.00993,
+          "accept_rate_safe": 0.65739,
+          "expected_loss": 3.01136,
+          "fn_rate_given_safe": 0.34261,
+          "fp_rate_given_bad": 0.00993,
+          "mean_probe_cost": 0.25501,
+          "mean_probes": 3.188
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.0001,
+          "accept_rate_safe": 0.0285,
+          "expected_loss": 0.8319,
+          "fn_rate_given_safe": 0.9715,
+          "fp_rate_given_bad": 0.0001,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.0007,
+          "accept_rate_safe": 0.72451,
+          "expected_loss": 0.81644,
+          "fn_rate_given_safe": 0.27549,
+          "fp_rate_given_bad": 0.0007,
+          "mean_probe_cost": 0.43532,
+          "mean_probes": 3.221
+        }
+      }
+    },
+    "rho_0.7": {
+      "R_1": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.33029,
+          "accept_rate_safe": 0.95878,
+          "expected_loss": 0.21044,
+          "fn_rate_given_safe": 0.04122,
+          "fp_rate_given_bad": 0.33029,
+          "mean_probe_cost": 0.09721,
+          "mean_probes": 1.215
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.25974,
+          "accept_rate_safe": 0.94663,
+          "expected_loss": 0.42477,
+          "fn_rate_given_safe": 0.05337,
+          "fp_rate_given_bad": 0.25974,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.04356,
+          "accept_rate_safe": 0.98698,
+          "expected_loss": 0.66062,
+          "fn_rate_given_safe": 0.01302,
+          "fp_rate_given_bad": 0.04356,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.29707,
+          "accept_rate_safe": 0.94357,
+          "expected_loss": 0.20905,
+          "fn_rate_given_safe": 0.05643,
+          "fp_rate_given_bad": 0.29707,
+          "mean_probe_cost": 0.09268,
+          "mean_probes": 1.159
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.32597,
+          "accept_rate_safe": 0.93911,
+          "expected_loss": 0.20692,
+          "fn_rate_given_safe": 0.06089,
+          "fp_rate_given_bad": 0.32597,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.33029,
+          "accept_rate_safe": 0.95878,
+          "expected_loss": 0.21044,
+          "fn_rate_given_safe": 0.04122,
+          "fp_rate_given_bad": 0.33029,
+          "mean_probe_cost": 0.09721,
+          "mean_probes": 1.215
+        }
+      },
+      "R_10": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.06363,
+          "accept_rate_safe": 0.75463,
+          "expected_loss": 0.52071,
+          "fn_rate_given_safe": 0.24537,
+          "fp_rate_given_bad": 0.06363,
+          "mean_probe_cost": 0.17796,
+          "mean_probes": 2.225
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.04928,
+          "accept_rate_safe": 0.72583,
+          "expected_loss": 0.64862,
+          "fn_rate_given_safe": 0.27417,
+          "fp_rate_given_bad": 0.04928,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.00984,
+          "accept_rate_safe": 0.95262,
+          "expected_loss": 0.70007,
+          "fn_rate_given_safe": 0.04738,
+          "fp_rate_given_bad": 0.00984,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.10769,
+          "accept_rate_safe": 0.84279,
+          "expected_loss": 0.53915,
+          "fn_rate_given_safe": 0.15721,
+          "fp_rate_given_bad": 0.10769,
+          "mean_probe_cost": 0.15285,
+          "mean_probes": 1.911
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.05329,
+          "accept_rate_safe": 0.64856,
+          "expected_loss": 0.47665,
+          "fn_rate_given_safe": 0.35144,
+          "fp_rate_given_bad": 0.05329,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.06032,
+          "accept_rate_safe": 0.96701,
+          "expected_loss": 0.37828,
+          "fn_rate_given_safe": 0.03299,
+          "fp_rate_given_bad": 0.06032,
+          "mean_probe_cost": 0.20326,
+          "mean_probes": 1.77
+        }
+      },
+      "R_100": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.00502,
+          "accept_rate_safe": 0.36063,
+          "expected_loss": 0.8697,
+          "fn_rate_given_safe": 0.63937,
+          "fp_rate_given_bad": 0.00502,
+          "mean_probe_cost": 0.2646,
+          "mean_probes": 3.308
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.00381,
+          "accept_rate_safe": 0.34036,
+          "expected_loss": 0.91032,
+          "fn_rate_given_safe": 0.65964,
+          "fp_rate_given_bad": 0.00381,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.00201,
+          "accept_rate_safe": 0.86839,
+          "expected_loss": 0.78882,
+          "fn_rate_given_safe": 0.13161,
+          "fp_rate_given_bad": 0.00201,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.05319,
+          "accept_rate_safe": 0.73865,
+          "expected_loss": 1.73342,
+          "fn_rate_given_safe": 0.26135,
+          "fp_rate_given_bad": 0.05319,
+          "mean_probe_cost": 0.21217,
+          "mean_probes": 2.652
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.00381,
+          "accept_rate_safe": 0.22759,
+          "expected_loss": 0.755,
+          "fn_rate_given_safe": 0.77241,
+          "fp_rate_given_bad": 0.00381,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.00642,
+          "accept_rate_safe": 0.88777,
+          "expected_loss": 0.57617,
+          "fn_rate_given_safe": 0.11223,
+          "fp_rate_given_bad": 0.00642,
+          "mean_probe_cost": 0.33189,
+          "mean_probes": 2.574
+        }
+      },
+      "R_1000": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.0003,
+          "accept_rate_safe": 0.0823,
+          "expected_loss": 1.0731,
+          "fn_rate_given_safe": 0.9177,
+          "fp_rate_given_bad": 0.0003,
+          "mean_probe_cost": 0.309,
+          "mean_probes": 3.862
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.0001,
+          "accept_rate_safe": 0.07834,
+          "expected_loss": 1.03707,
+          "fn_rate_given_safe": 0.92166,
+          "fp_rate_given_bad": 0.0001,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.0005,
+          "accept_rate_safe": 0.70652,
+          "expected_loss": 0.98537,
+          "fn_rate_given_safe": 0.29348,
+          "fp_rate_given_bad": 0.0005,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.02569,
+          "accept_rate_safe": 0.62112,
+          "expected_loss": 6.93765,
+          "fn_rate_given_safe": 0.37888,
+          "fp_rate_given_bad": 0.02569,
+          "mean_probe_cost": 0.25315,
+          "mean_probes": 3.164
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.0001,
+          "accept_rate_safe": 0.0281,
+          "expected_loss": 0.8348,
+          "fn_rate_given_safe": 0.9719,
+          "fp_rate_given_bad": 0.0001,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.0006,
+          "accept_rate_safe": 0.72357,
+          "expected_loss": 0.79307,
+          "fn_rate_given_safe": 0.27643,
+          "fp_rate_given_bad": 0.0006,
+          "mean_probe_cost": 0.4355,
+          "mean_probes": 3.222
+        }
+      }
+    },
+    "rho_0.9": {
+      "R_1": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.33139,
+          "accept_rate_safe": 0.94641,
+          "expected_loss": 0.22568,
+          "fn_rate_given_safe": 0.05359,
+          "fp_rate_given_bad": 0.33139,
+          "mean_probe_cost": 0.10296,
+          "mean_probes": 1.287
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.30748,
+          "accept_rate_safe": 0.94072,
+          "expected_loss": 0.44105,
+          "fn_rate_given_safe": 0.05928,
+          "fp_rate_given_bad": 0.30748,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.04229,
+          "accept_rate_safe": 0.98808,
+          "expected_loss": 0.65947,
+          "fn_rate_given_safe": 0.01192,
+          "fp_rate_given_bad": 0.04229,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.28066,
+          "accept_rate_safe": 0.92322,
+          "expected_loss": 0.22082,
+          "fn_rate_given_safe": 0.07678,
+          "fp_rate_given_bad": 0.28066,
+          "mean_probe_cost": 0.0933,
+          "mean_probes": 1.166
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.33029,
+          "accept_rate_safe": 0.93849,
+          "expected_loss": 0.2084,
+          "fn_rate_given_safe": 0.06151,
+          "fp_rate_given_bad": 0.33029,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.33139,
+          "accept_rate_safe": 0.94641,
+          "expected_loss": 0.22568,
+          "fn_rate_given_safe": 0.05359,
+          "fp_rate_given_bad": 0.33139,
+          "mean_probe_cost": 0.10296,
+          "mean_probes": 1.287
+        }
+      },
+      "R_10": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.06077,
+          "accept_rate_safe": 0.68947,
+          "expected_loss": 0.57206,
+          "fn_rate_given_safe": 0.31053,
+          "fp_rate_given_bad": 0.06077,
+          "mean_probe_cost": 0.18756,
+          "mean_probes": 2.345
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.05545,
+          "accept_rate_safe": 0.67625,
+          "expected_loss": 0.70117,
+          "fn_rate_given_safe": 0.32375,
+          "fp_rate_given_bad": 0.05545,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.00994,
+          "accept_rate_safe": 0.95407,
+          "expected_loss": 0.69925,
+          "fn_rate_given_safe": 0.04593,
+          "fp_rate_given_bad": 0.00994,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.12396,
+          "accept_rate_safe": 0.81418,
+          "expected_loss": 0.6026,
+          "fn_rate_given_safe": 0.18582,
+          "fp_rate_given_bad": 0.12396,
+          "mean_probe_cost": 0.15452,
+          "mean_probes": 1.932
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.05585,
+          "accept_rate_safe": 0.65602,
+          "expected_loss": 0.47737,
+          "fn_rate_given_safe": 0.34398,
+          "fp_rate_given_bad": 0.05585,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.06258,
+          "accept_rate_safe": 0.96558,
+          "expected_loss": 0.38478,
+          "fn_rate_given_safe": 0.03442,
+          "fp_rate_given_bad": 0.06258,
+          "mean_probe_cost": 0.20318,
+          "mean_probes": 1.77
+        }
+      },
+      "R_100": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.00372,
+          "accept_rate_safe": 0.26437,
+          "expected_loss": 0.92144,
+          "fn_rate_given_safe": 0.73563,
+          "fp_rate_given_bad": 0.00372,
+          "mean_probe_cost": 0.27639,
+          "mean_probes": 3.455
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.00352,
+          "accept_rate_safe": 0.25718,
+          "expected_loss": 0.96545,
+          "fn_rate_given_safe": 0.74282,
+          "fp_rate_given_bad": 0.00352,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.00171,
+          "accept_rate_safe": 0.8667,
+          "expected_loss": 0.78262,
+          "fn_rate_given_safe": 0.1333,
+          "fp_rate_given_bad": 0.00171,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.06941,
+          "accept_rate_safe": 0.72105,
+          "expected_loss": 2.14981,
+          "fn_rate_given_safe": 0.27895,
+          "fp_rate_given_bad": 0.06941,
+          "mean_probe_cost": 0.21279,
+          "mean_probes": 2.66
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.00271,
+          "accept_rate_safe": 0.21984,
+          "expected_loss": 0.7335,
+          "fn_rate_given_safe": 0.78016,
+          "fp_rate_given_bad": 0.00271,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.00573,
+          "accept_rate_safe": 0.88734,
+          "expected_loss": 0.56122,
+          "fn_rate_given_safe": 0.11266,
+          "fp_rate_given_bad": 0.00573,
+          "mean_probe_cost": 0.3341,
+          "mean_probes": 2.588
+        }
+      },
+      "R_1000": {
+        "corr_discounted_sprt": {
+          "accept_rate_bad": 0.0001,
+          "accept_rate_safe": 0.04004,
+          "expected_loss": 1.05924,
+          "fn_rate_given_safe": 0.95996,
+          "fp_rate_given_bad": 0.0001,
+          "mean_probe_cost": 0.31319,
+          "mean_probes": 3.915
+        },
+        "fixed_deep_k4": {
+          "accept_rate_bad": 0.0001,
+          "accept_rate_safe": 0.03878,
+          "expected_loss": 1.067,
+          "fn_rate_given_safe": 0.96122,
+          "fp_rate_given_bad": 0.0001,
+          "mean_probe_cost": 0.32,
+          "mean_probes": 4.0
+        },
+        "fixed_ortho_k4": {
+          "accept_rate_bad": 0.0002,
+          "accept_rate_safe": 0.70837,
+          "expected_loss": 0.90905,
+          "fn_rate_given_safe": 0.29163,
+          "fp_rate_given_bad": 0.0002,
+          "mean_probe_cost": 0.64,
+          "mean_probes": 4.0
+        },
+        "naive_wald_sprt": {
+          "accept_rate_bad": 0.03898,
+          "accept_rate_safe": 0.61325,
+          "expected_loss": 10.24303,
+          "fn_rate_given_safe": 0.38675,
+          "fp_rate_given_bad": 0.03898,
+          "mean_probe_cost": 0.25253,
+          "mean_probes": 3.157
+        },
+        "oneshot_mvbc_k1": {
+          "accept_rate_bad": 0.0001,
+          "accept_rate_safe": 0.02806,
+          "expected_loss": 0.83505,
+          "fn_rate_given_safe": 0.97194,
+          "fp_rate_given_bad": 0.0001,
+          "mean_probe_cost": 0.08,
+          "mean_probes": 1.0
+        },
+        "ortho_switch_sprt": {
+          "accept_rate_bad": 0.0003,
+          "accept_rate_safe": 0.72488,
+          "expected_loss": 0.7183,
+          "fn_rate_given_safe": 0.27512,
+          "fp_rate_given_bad": 0.0003,
+          "mean_probe_cost": 0.43665,
+          "mean_probes": 3.229
+        }
+      }
+    }
+  },
+  "kill_gates": {
+    "G1_WALD_SPRT_BEATS_FIXED_UNDER_ORTHOGONAL": {
+      "mean_loss_reduction_pct": 8.2,
+      "per_R_reduction_pct": {
+        "R_1": 11.34,
+        "R_10": 15.33,
+        "R_100": 2.07,
+        "R_1000": 4.04
+      },
+      "verdict": "FALSIFIED",
+      "wins_vs_best_fixed_at_rho0": "4/4"
+    },
+    "G2_NAIVE_SPRT_BREAKS_UNDER_CORRELATED_PROBES": {
+      "fp_disc_R100": 0.00502,
+      "fp_disc_R1000": 0.0003,
+      "fp_naive_R100": 0.05319,
+      "fp_naive_R1000": 0.02569,
+      "fp_ratio_R1000_rho07": 85.63,
+      "fp_ratio_R100_rho07": 10.6,
+      "verdict": "SURVIVED"
+    },
+    "G3_ORTHO_SWITCH_SPRT_RESCUES_CORRELATED_HIGH_RISK": {
+      "loss_cut_vs_corr_disc_R1000_pct": 26.1,
+      "loss_cut_vs_corr_disc_R100_pct": 33.75,
+      "loss_cut_vs_naive_R1000_pct": 88.57,
+      "loss_cut_vs_naive_R100_pct": 66.76,
+      "ortho_switch_vs_fixed_ortho_R1000_loss": [
+        0.79307,
+        0.98537
+      ],
+      "ortho_switch_vs_fixed_ortho_R100_loss": [
+        0.57617,
+        0.78882
+      ],
+      "verdict": "FALSIFIED"
+    }
+  },
+  "n_trials_per_rho": 40000,
+  "parameters": {
+    "c_ortho_probe": 0.16,
+    "c_probe": 0.08,
+    "k_max": 4,
+    "p_bad": 0.25,
+    "snr": 2.0
+  },
+  "schema_version": "pvft-asym-handshake-sprt-01/v1"
+}

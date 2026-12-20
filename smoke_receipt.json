@@ -1,8 +1,9 @@
 {
   "all_passed": true,
-  "elapsed_ms": 0.219,
-  "schema_version": "atlas-stack-bench-smoke/v1",
+  "elapsed_ms": 0.313,
+  "schema_version": "atlas-stack-bench-smoke/v2",
   "t1_pvs_score": 0.693147,
+  "t2_correlated_sprt_var_inflation_rho07_n8": 5.9,
   "t2_omniscience_stock_vs_vl": [
     -50.0,
     50.0
@@ -11,13 +12,28 @@
     0.008035,
     548.964248
   ],
+  "t3_posnorm_uniform_flat": [
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0
+  ],
   "t4_tet_euler": 2,
   "t5_mcnemar_p": 0.00195312,
+  "t5_uniform_seam_miss_prob_1pct_100": 0.366032,
+  "t6_burling_rand_bad": 0.733333,
+  "t6_propp_bad_violations": [
+    "ORDER_INVERSION:K_BEFORE_A",
+    "ORDER_INVERSION:I_BEFORE_H",
+    "ORDER_INVERSION:I_BEFORE_A"
+  ],
   "tracks_passed": {
     "T1": true,
     "T2": true,
     "T3": true,
     "T4": true,
-    "T5": true
+    "T5": true,
+    "T6": true
   }
 }
