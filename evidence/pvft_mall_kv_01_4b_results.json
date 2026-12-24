@@ -464,7 +464,7 @@
       "verdict": "SURVIVED"
     }
   },
-  "model_dir": "/mnt/nvme/models/Qwen3.5-4B",
+  "model_dir": "Qwen3.5-4B",
   "n_gdn_layers": 24,
   "n_tock_layers": 8,
   "schema_version": "pvft-mall-kv-01/v1"

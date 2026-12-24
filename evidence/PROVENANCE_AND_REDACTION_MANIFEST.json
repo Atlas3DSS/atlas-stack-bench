@@ -1,0 +1,76 @@
+{
+  "schema": "atlas_evidence_provenance_manifest/v1",
+  "repo": "atlas-stack-bench",
+  "certifies_zero_unknowns": false,
+  "purpose": "Records host-path redactions (local home directory and local NVMe model-store prefixes) applied to bundled evidence JSON files during PVF-World W4A compliance remediation without altering any measured numerical telemetry, counts, or pass/fail verdicts.",
+  "output_sha256_caveat": {
+    "file": "evidence/beat3_sm70_v2_results.json",
+    "observed_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equals_sha256_empty_bytes": true,
+    "affected_runs": 12,
+    "explanation": "All 12 completed runs (completion_tokens=256) recorded SHA-256(b\"\") because the upstream capture script hashed an empty response content string rather than generated token IDs or reasoning_content. Do not treat output_sha256 in this archived vault as a non-empty text digest.",
+    "failed_arm_disclosed": {
+      "label": "Qwen3.8-27B-NVFP4-sm70-default",
+      "error": "health timeout 240s",
+      "runs_completed": 0
+    }
+  },
+  "redacted_files": [
+    {
+      "file": "evidence/beat3_sm70_v2_results.json",
+      "pre_redaction_sha256": "96e26de1aa3d159a9545085d3e42c15ea28dfeeb01e39f9669cf342d1f74d841",
+      "post_redaction_sha256": "ed833473d4a9d2c2c5cbd686d205166ea03e0f30683ca6d3148d8108eda23ab2",
+      "changes": [
+        "serve_bin: stripped local home-directory prefix to basename ingine-serve (serve_bin_sha256 preserved)",
+        "model_dir & extra_args: stripped local NVMe model-store prefix to relative model identifiers",
+        "added certifies_zero_unknowns=false and output_sha256_note documenting empty-string SHA-256(b\"\")"
+      ],
+      "numeric_telemetry_modified": false
+    },
+    {
+      "file": "evidence/concept_blobs_qwen35_4b.json",
+      "pre_redaction_sha256": "8efa969b38747c41a1395dfdefa2946b97dbc4a2f99f80ac95bb6983aa6103d2",
+      "post_redaction_sha256": "cece533d6296a24fd691933969b7c680ce869683f5f9156b479ef037ae47eb86",
+      "changes": [
+        "model_dir: stripped local NVMe model-store prefix to Qwen3.5-4B"
+      ],
+      "numeric_telemetry_modified": false
+    },
+    {
+      "file": "evidence/p89_remake_qwen35_4b.json",
+      "pre_redaction_sha256": "aca48161adf1a598248906b4bf862d5ff41f5b2bc6ca8e6403a285a5ecdff212",
+      "post_redaction_sha256": "958271748aee76c0fa513a66eeeefb4976d2e1247cea3ce4b63cffd05c6c61dc",
+      "changes": [
+        "model_dir: stripped local NVMe model-store prefix to Qwen3.5-4B"
+      ],
+      "numeric_telemetry_modified": false
+    },
+    {
+      "file": "evidence/pvft_d4_e8_polytope_kv_01_results.json",
+      "pre_redaction_sha256": "682709d4d4e01a0ad8a6c9f7aa90fca007a3b969292f564edc1b11778a176abc",
+      "post_redaction_sha256": "20cfdb507feefd30c7934a112813e044726c60ee084b64a1f077eb750cf3d3da",
+      "changes": [
+        "model_dir: stripped local NVMe model-store prefix to Qwen3.5-4B"
+      ],
+      "numeric_telemetry_modified": false
+    },
+    {
+      "file": "evidence/pvft_inverse_anchor_kv_01_results.json",
+      "pre_redaction_sha256": "f3d10599be3b4ce078014083c3b32ffdd5513615be982fa581cbb5ddd6bc310d",
+      "post_redaction_sha256": "826ef40f9326a8a38019730dbb86d88201ea2110400dcb01ba7081009cf370e6",
+      "changes": [
+        "model_dir: stripped local NVMe model-store prefix to Qwen3.5-4B"
+      ],
+      "numeric_telemetry_modified": false
+    },
+    {
+      "file": "evidence/pvft_mall_kv_01_4b_results.json",
+      "pre_redaction_sha256": "58cbca54ab1c72090e832a314123bac36d37e761f3d51be1e5cd3749a2bbe577",
+      "post_redaction_sha256": "075553889c4db523ce28ba6688f12106fc573596f2291490be6adfda57f70691",
+      "changes": [
+        "model_dir: stripped local NVMe model-store prefix to Qwen3.5-4B"
+      ],
+      "numeric_telemetry_modified": false
+    }
+  ]
+}

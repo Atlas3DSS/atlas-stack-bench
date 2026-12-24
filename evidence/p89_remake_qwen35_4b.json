@@ -1,6 +1,6 @@
 {
   "schema_version": "atlas-pvft-project89-thank-break-remake/v1",
-  "model_dir": "/mnt/nvme/models/Qwen3.5-4B",
+  "model_dir": "Qwen3.5-4B",
   "hidden_size": 2560,
   "n_full_attn_layers": 8,
   "n_heads_per_layer": 16,

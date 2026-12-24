@@ -837,6 +837,6 @@
     "all_invariants_pass": true,
     "hadamard_256_orth_err": 0.0
   },
-  "model_dir": "/mnt/nvme/models/Qwen3.5-4B",
+  "model_dir": "Qwen3.5-4B",
   "schema_version": "pvft-d4-e8-polytope-kv-01/v1"
 }

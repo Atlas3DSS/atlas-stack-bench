@@ -1,7 +1,7 @@
 {
   "schema_version": "atlas-pvft-concept-blobs-audit/v1",
   "paper_ref": "24051_Concept_Blobs_The_Geomet.pdf (ICLR 2027 submission)",
-  "model_dir": "/mnt/nvme/models/Qwen3.5-4B",
+  "model_dir": "Qwen3.5-4B",
   "confirm_table2_anonymization": {
     "raw_object_acc": 1.0,
     "raw_color_acc": 1.0,

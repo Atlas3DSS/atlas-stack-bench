@@ -505,7 +505,7 @@
       "winners_pure": []
     }
   },
-  "model_dir": "/mnt/nvme/models/Qwen3.5-4B",
+  "model_dir": "Qwen3.5-4B",
   "position_bias_diagnostics": {
     "mean_corr_peakiness_vs_pos_nosink4": -0.5456,
     "mean_corr_posnorm_vs_pos_nosink4": 0.3895,
