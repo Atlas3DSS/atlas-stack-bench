@@ -164,6 +164,9 @@ except ImportError:  # pragma: no cover - local offline verification path
     kbench = _LocalKBench()
 
 
+_JSON_OBJ_RE = re.compile(r"\{.*\}", re.S)
+
+
 def _extract_json_object(text: str) -> Dict[str, Any]:
     """Extract and parse the first JSON object found in model output text.
 
@@ -176,7 +179,7 @@ def _extract_json_object(text: str) -> Dict[str, Any]:
     Raises:
         ValueError: If no ``{...}`` JSON object is present or JSON is invalid.
     """
-    match = re.search(r"\{.*\}", text, re.S)
+    match = _JSON_OBJ_RE.search(text)
     if not match:
         raise ValueError("No JSON object found in model output")
     return json.loads(match.group(0))

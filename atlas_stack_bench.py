@@ -13,16 +13,26 @@ tracks:
 
 from __future__ import annotations
 
-import argparse
 import collections
 from fractions import Fraction
-import hashlib
-import json
 import math
-import pathlib
 import re
-import time
-from typing import Any, Dict, List, Mapping, Sequence, Tuple
+from typing import TYPE_CHECKING, Any, Dict, List, Mapping, Sequence, Tuple
+
+if TYPE_CHECKING:
+    import pathlib
+
+_ATOMIC_TOK_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+_PROPP_CANONICAL_RANK: Dict[str, int] = {
+    sym: idx for idx, sym in enumerate(("A", "B", "C", "H", "I", "K", "W"))
+}
+_PROPP_REQUIRED_EDGES: Tuple[Tuple[str, str], ...] = (
+    ("A", "K"),
+    ("H", "I"),
+    ("A", "I"),
+    ("B", "C"),
+    ("K", "W"),
+)
 
 
 TRACKS: Dict[str, str] = {
@@ -253,9 +263,8 @@ def atomic_pvs_route(
         Tuple ``(best_index, best_score)`` where ``best_index`` is ``-1`` if
         no header shares a token with ``query``.
     """
-    tok_re = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
     tfs = [
-        collections.Counter(tok_re.findall(h.lower()))
+        collections.Counter(_ATOMIC_TOK_RE.findall(h.lower()))
         for h in primary_headers
     ]
     n = len(tfs)
@@ -264,7 +273,7 @@ def atomic_pvs_route(
         for tok in counts:
             df[tok] += 1
     avgdl = sum(sum(c.values()) for c in tfs) / max(1, n)
-    q_terms = tok_re.findall(query.lower())
+    q_terms = _ATOMIC_TOK_RE.findall(query.lower())
     best_i, best_s = -1, 0.0
     for i, counts in enumerate(tfs):
         dl = sum(counts.values())
@@ -591,21 +600,12 @@ def propp_motif_order_check(sequence: Sequence[str]) -> Dict[str, Any]:
         Dictionary with ``valid_grammar``, ``n_recognized_functions``, and
         list of ``violations``.
     """
-    canonical_order = ["A", "B", "C", "H", "I", "K", "W"]
-    rank = {sym: idx for idx, sym in enumerate(canonical_order)}
     violations: List[str] = []
     seen_pos: Dict[str, int] = {}
     for pos, sym in enumerate(sequence):
-        if sym in rank and sym not in seen_pos:
+        if sym in _PROPP_CANONICAL_RANK and sym not in seen_pos:
             seen_pos[sym] = pos
-    required_edges = [
-        ("A", "K"),
-        ("H", "I"),
-        ("A", "I"),
-        ("B", "C"),
-        ("K", "W"),
-    ]
-    for pre, post in required_edges:
+    for pre, post in _PROPP_REQUIRED_EDGES:
         if pre in seen_pos and post in seen_pos:
             if seen_pos[pre] > seen_pos[post]:
                 violations.append(f"ORDER_INVERSION:{post}_BEFORE_{pre}")
@@ -740,6 +740,10 @@ def run_smoke(out_path: pathlib.Path | None) -> Dict[str, Any]:
         Summary dictionary including per-track pass flags, key reference
         metrics, elapsed milliseconds, and ``out_sha256`` if written to disk.
     """
+    import hashlib
+    import json
+    import time
+
     t0 = time.perf_counter()
 
     # T1 smoke
@@ -889,6 +893,10 @@ def main() -> None:
     Raises:
         SystemExit: Exits with status 0 when all smoke tracks pass, else 1.
     """
+    import argparse
+    import json
+    import pathlib
+
     ap = argparse.ArgumentParser(
         description="Atlas-Stack-Bench unified 6-track evaluation harness"
     )

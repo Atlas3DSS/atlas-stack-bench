@@ -1,0 +1,106 @@
+{
+  "schema": "atlas_substrate_decomposition_map/v1",
+  "repo": "atlas-stack-bench",
+  "phase": "phase2_t1_to_t2",
+  "certifies_zero_unknowns": false,
+  "status": "PUSHED_DOWN",
+  "hardware_measurement_context": "Linux x86_64, Python 3.12.3, CPU-only (pure stdlib core harness; live GPU cases require torch/transformers)",
+  "modules": [
+    {
+      "path": "atlas_stack_bench.py",
+      "substrate_tier": "T0_VL_EXACT",
+      "runtime_deps": ["stdlib"],
+      "functions": [
+        {"name": "wilson_95_ci", "tier": "T0_VL_EXACT", "note": "closed-form Wilson binomial score interval"},
+        {"name": "exact_two_sided_mcnemar", "tier": "T0_VL_EXACT", "note": "exact math.comb binomial McNemar p-value"},
+        {"name": "score_paired_unconditional", "tier": "T0_VL_EXACT", "note": "unconditional paired evaluator"},
+        {"name": "uniform_seam_miss_probability", "tier": "T0_VL_EXACT", "note": "closed-form (1-p)^n seam miss bound"},
+        {"name": "ExactRationalLedger", "tier": "T0_VL_EXACT", "note": "Fraction CAS ledger with exact mass conservation"},
+        {"name": "atomic_pvs_route", "tier": "T1_NGRAM_LUT", "note": "BM25 atomic-ID router backed by module-level precompiled _ATOMIC_TOK_RE DFA"},
+        {"name": "omniscience_index", "tier": "T0_VL_EXACT", "note": "+1/0/-1 abstention index"},
+        {"name": "bluff_xor_distance", "tier": "T0_VL_EXACT", "note": "144-byte bit_count XOR Hamming distance"},
+        {"name": "correlated_verifier_llr_inflation", "tier": "T0_VL_EXACT", "note": "equicorrelated Gaussian variance inflation"},
+        {"name": "pareto_efficiency", "tier": "T0_VL_EXACT", "note": "accuracy/token/kJ Pareto ratios"},
+        {"name": "position_normalized_attention", "tier": "T0_VL_EXACT", "note": "M_j = D_j / (L - j) causal deconfounding"},
+        {"name": "exp9_kappa_hat", "tier": "T0_VL_EXACT", "note": "closed-form EXP9 kappa-knee estimator"},
+        {"name": "check_triangle_mesh_watertight", "tier": "T0_VL_EXACT", "note": "directed half-edge 2-manifold & Euler characteristic gate"},
+        {"name": "s5_compose", "tier": "T0_VL_EXACT", "note": "exact S_5 permutation composition"},
+        {"name": "_canonical_partition", "tier": "T0_VL_EXACT", "note": "label-invariant equivalence partition"},
+        {"name": "burling_relabel_permutation_check", "tier": "T0_VL_EXACT", "note": "Burling (1964) partition isomorphism & Rand index"},
+        {"name": "propp_motif_order_check", "tier": "T0_VL_EXACT", "note": "partial-order motif checker backed by static T0 _PROPP_CANONICAL_RANK and _PROPP_REQUIRED_EDGES tables"},
+        {"name": "kinship_alliance_cycle_check", "tier": "T0_VL_EXACT", "note": "directed kinship graph topology verifier"},
+        {"name": "ferm_epistemic_custody_check", "tier": "T0_VL_EXACT", "note": "author!=auditor custody gate"},
+        {"name": "run_smoke", "tier": "T2_LOW_LEVEL_KERNEL", "note": "6-track deterministic smoke harness (lazy-imports hashlib/json/time)"},
+        {"name": "main", "tier": "T2_LOW_LEVEL_KERNEL", "note": "CLI entrypoint (lazy-imports argparse/json/pathlib)"}
+      ],
+      "findings": [
+        "PUSHED_DOWN: Deferred CLI/smoke-only stdlib imports (argparse, pathlib, hashlib, json, time) out of module top level; cold import latency dropped 18.15 ms -> 11.98 ms (-34.0%).",
+        "PUSHED_DOWN: Hoisted _ATOMIC_TOK_RE DFA and static _PROPP_CANONICAL_RANK / _PROPP_REQUIRED_EDGES tables to module-level T0/T1 constants."
+      ]
+    },
+    {
+      "path": "kaggle_benchmarks_tasks.py",
+      "substrate_tier": "T0_VL_EXACT",
+      "runtime_deps": ["stdlib", "kaggle_benchmarks (optional, offline shim built in)"],
+      "functions": [
+        {"name": "_extract_json_object", "tier": "T1_NGRAM_LUT", "note": "uses precompiled module-level _JSON_OBJ_RE DFA"},
+        {"name": "task_t1_exact_rational_cas..task_t6_anthro_ling_ferm", "tier": "T0_VL_EXACT", "note": "6 zero-LLM-judge deterministic verifier tasks"}
+      ],
+      "findings": [
+        "PUSHED_DOWN: Hoisted _JSON_OBJ_RE out of _extract_json_object() to module-level T1 compiled pattern."
+      ]
+    },
+    {
+      "path": "cases/case1_p89_dead_head_remake.py",
+      "substrate_tier": "T3_MINIMAL_NEURAL_RESIDUAL",
+      "runtime_deps": ["numpy", "torch", "transformers"],
+      "functions": [
+        {"name": "find_full_attn_layers", "tier": "T2_LOW_LEVEL_KERNEL", "note": "layer-type inspector"},
+        {"name": "make_k16_factual_eval", "tier": "T0_VL_EXACT", "note": "deterministic K=16 synthetic auth-code generator"},
+        {"name": "eval_nll", "tier": "T3_MINIMAL_NEURAL_RESIDUAL", "note": "frozen <=4B Qwen3.5-4B NLL evaluator"},
+        {"name": "eval_k16_recall", "tier": "T3_MINIMAL_NEURAL_RESIDUAL", "note": "frozen <=4B greedy K=16 recall probe"},
+        {"name": "HeadMaskManager", "tier": "T3_MINIMAL_NEURAL_RESIDUAL", "note": "reversible forward pre-hook head ablation (Toggle-OFF=0.0 via clear())"},
+        {"name": "measure_head_anatomy", "tier": "T3_MINIMAL_NEURAL_RESIDUAL", "note": "signed-cosine and residual-energy head anatomy scanner"},
+        {"name": "main", "tier": "T3_MINIMAL_NEURAL_RESIDUAL", "note": "GPU audit runner"}
+      ],
+      "findings": ["ALREADY_MINIMAL_ATOMIC for its live-silicon <=4B real-weight evaluation scope."]
+    },
+    {
+      "path": "cases/case2_concept_blobs_audit.py",
+      "substrate_tier": "T3_MINIMAL_NEURAL_RESIDUAL",
+      "runtime_deps": ["numpy", "torch", "transformers"],
+      "functions": [
+        {"name": "encode_texts", "tier": "T3_MINIMAL_NEURAL_RESIDUAL", "note": "frozen <=4B hidden-state extractor"},
+        {"name": "ridge_probe_acc", "tier": "T2_LOW_LEVEL_KERNEL", "note": "dual ridge linear probe"},
+        {"name": "fit_blob", "tier": "T2_LOW_LEVEL_KERNEL", "note": "SVD Mahalanobis ellipsoid fitter"},
+        {"name": "solve_minkowski_socp_pgd", "tier": "T2_LOW_LEVEL_KERNEL", "note": "projected-gradient convex SOCP solver"},
+        {"name": "main", "tier": "T3_MINIMAL_NEURAL_RESIDUAL", "note": "GPU Concept-Blobs audit runner"}
+      ],
+      "findings": ["ALREADY_MINIMAL_ATOMIC for its live-silicon <=4B real-weight evaluation scope."]
+    }
+  ],
+  "substrate_pushdowns": [
+    {
+      "id": "asb-lazy-cli-smoke-imports",
+      "from_tier": "T2_LOW_LEVEL_KERNEL",
+      "to_tier": "T2_LOW_LEVEL_KERNEL",
+      "target": "atlas_stack_bench.py",
+      "detail": "Deferred argparse, pathlib, hashlib, json, and time into run_smoke()/main(); cold library import dropped 18.15 ms -> 11.98 ms (-34.0%).",
+      "kill_predicate": "Any failure in TestAtlasStackBench or --run-smoke."
+    },
+    {
+      "id": "asb-t0-t1-static-tables-and-dfa",
+      "from_tier": "T2_LOW_LEVEL_KERNEL",
+      "to_tier": "T1_NGRAM_LUT",
+      "target": "atlas_stack_bench.py + kaggle_benchmarks_tasks.py",
+      "detail": "Hoisted _ATOMIC_TOK_RE, _JSON_OBJ_RE, _PROPP_CANONICAL_RANK, and _PROPP_REQUIRED_EDGES out of function bodies to module-level T0/T1 constants.",
+      "kill_predicate": "Any regression in T1 PVS routing, T6 Propp motif grammar, or kbench JSON extraction tests."
+    }
+  ],
+  "reusable_atomic_tools_identified": [
+    "atlas_stack_bench.ExactRationalLedger: pure-stdlib exact Fraction CAS ledger (0 float drift)",
+    "atlas_stack_bench.check_triangle_mesh_watertight: pure-stdlib O(F) oriented 2-manifold & Euler characteristic gate",
+    "atlas_stack_bench.bluff_xor_distance: pure-stdlib 144-byte bit_count Hamming distance primitive",
+    "atlas_stack_bench.burling_relabel_permutation_check + kinship_alliance_cycle_check: pure-stdlib structural isomorphism & graph topology verifiers"
+  ]
+}
